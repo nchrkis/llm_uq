@@ -3,7 +3,7 @@
 This repository contains the experimental outputs, prompt templates,
 and supplementary materials accompanying the paper:
 
-> **A Model-Agnostic Uncertainty Quantification Framework for Retrieval-Augmented LLM Clinical Prediction**
+> **Uncertainty-Aware Reliability Layer for Retrieval-Augmented LLM Clinical Decision Support in Pancreatic Cancer Biomarker Triage**
 >
 > Panagiotis Tirchas, Nicholas Christakis, Dimitris Drikakis
 >
