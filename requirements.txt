@@ -1,0 +1,9 @@
+# Python >= 3.9
+pandas
+numpy
+scikit-learn
+matplotlib
+openpyxl
+sentence-transformers   # only for scripts/uncertainty_measurer.py (downloads all-mpnet-base-v2 once)
+torch                   # required by sentence-transformers
+# openai               # only for scripts/generate_llm_predictions.py, which is NOT needed to reproduce the paper

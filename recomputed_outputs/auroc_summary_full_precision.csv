@@ -1,0 +1,9 @@
+experiment,uncertainty_metric,AUROC_full,AUROC_3dp,n_patients,n_errors
+cancer_context,Aleatoric,0.5311320754716982,0.531,63,10
+cancer_context,Epistemic,0.5311320754716982,0.531,63,10
+cancer_context,Diff. Semantic,0.6962264150943396,0.696,63,10
+cancer_context,Repeat Semantic,0.7518867924528302,0.752,63,10
+cancer_no_context,Aleatoric,0.5367132867132867,0.537,63,11
+cancer_no_context,Epistemic,0.5454545454545454,0.545,63,11
+cancer_no_context,Diff. Semantic,0.5769230769230769,0.577,63,11
+cancer_no_context,Repeat Semantic,0.6398601398601399,0.640,63,11

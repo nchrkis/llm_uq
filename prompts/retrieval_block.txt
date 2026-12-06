@@ -1,0 +1,15 @@
+-----------------------------------------------------
+RETRIEVED REFERENCE PATIENTS (CLINICAL CONTEXT)
+-----------------------------------------------------
+For contextual comparison, below are the 5 most similar prior patients
+retrieved from the 146-patient reference cohort using standardised
+Euclidean distance across age and the six biomarker measurements,
+together with their confirmed diagnostic outcomes (0 = no cancer,
+1 = pancreatic cancer). Use these cases as clinical comparators while
+making each prediction independently:
+
+- {closest_patient_1}
+- {closest_patient_2}
+- {closest_patient_3}
+- {closest_patient_4}
+- {closest_patient_5}

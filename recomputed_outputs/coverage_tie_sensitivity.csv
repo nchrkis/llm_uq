@@ -1,0 +1,33 @@
+condition,measure,coverage_pct,n_retained,ordered,tie_avg,min,max
+cancer_context,Aleatoric,100,63,15.9,15.9,15.9,15.9
+cancer_context,Aleatoric,90,56,12.5,15.0,8.9,16.1
+cancer_context,Aleatoric,80,50,10.0,15.0,0.0,18.0
+cancer_context,Aleatoric,70,44,9.1,15.0,0.0,20.5
+cancer_context,Epistemic,100,63,15.9,15.9,15.9,15.9
+cancer_context,Epistemic,90,56,12.5,15.0,8.9,16.1
+cancer_context,Epistemic,80,50,10.0,15.0,0.0,18.0
+cancer_context,Epistemic,70,44,9.1,15.0,0.0,20.5
+cancer_context,Diff. Semantic,100,63,15.9,15.9,15.9,15.9
+cancer_context,Diff. Semantic,90,56,12.5,13.5,10.7,14.3
+cancer_context,Diff. Semantic,80,50,12.0,12.6,8.0,16.0
+cancer_context,Diff. Semantic,70,44,11.4,11.5,9.1,18.2
+cancer_context,Repeat Semantic,100,63,15.9,15.9,15.9,15.9
+cancer_context,Repeat Semantic,90,56,10.7,13.6,8.9,16.1
+cancer_context,Repeat Semantic,80,50,8.0,10.9,6.0,18.0
+cancer_context,Repeat Semantic,70,44,6.8,7.6,6.8,9.1
+cancer_no_context,Aleatoric,100,63,17.5,17.5,17.5,17.5
+cancer_no_context,Aleatoric,90,56,14.3,16.4,8.9,17.9
+cancer_no_context,Aleatoric,80,50,12.0,16.4,0.0,20.0
+cancer_no_context,Aleatoric,70,44,11.4,16.4,0.0,22.7
+cancer_no_context,Epistemic,100,63,17.5,17.5,17.5,17.5
+cancer_no_context,Epistemic,90,56,14.3,16.1,7.1,17.9
+cancer_no_context,Epistemic,80,50,12.0,16.1,0.0,20.0
+cancer_no_context,Epistemic,70,44,11.4,16.1,0.0,22.7
+cancer_no_context,Diff. Semantic,100,63,17.5,17.5,17.5,17.5
+cancer_no_context,Diff. Semantic,90,56,16.1,15.2,12.5,16.1
+cancer_no_context,Diff. Semantic,80,50,16.0,15.0,14.0,18.0
+cancer_no_context,Diff. Semantic,70,44,11.4,14.9,9.1,15.9
+cancer_no_context,Repeat Semantic,100,63,17.5,17.5,17.5,17.5
+cancer_no_context,Repeat Semantic,90,56,14.3,13.9,12.5,14.3
+cancer_no_context,Repeat Semantic,80,50,14.0,13.2,12.0,16.0
+cancer_no_context,Repeat Semantic,70,44,9.1,12.8,6.8,13.6

@@ -1,0 +1,9 @@
+condition,metric,cov_100_n,cov_100_risk_pct,cov_90_n,cov_90_risk_pct,cov_80_n,cov_80_risk_pct,cov_70_n,cov_70_risk_pct
+cancer_context,Aleatoric,63,15.9,56,12.5,50,10.0,44,9.1
+cancer_context,Epistemic,63,15.9,56,12.5,50,10.0,44,9.1
+cancer_context,Diff. Semantic,63,15.9,56,12.5,50,12.0,44,11.4
+cancer_context,Repeat Semantic,63,15.9,56,10.7,50,8.0,44,6.8
+cancer_no_context,Aleatoric,63,17.5,56,14.3,50,12.0,44,11.4
+cancer_no_context,Epistemic,63,17.5,56,14.3,50,12.0,44,11.4
+cancer_no_context,Diff. Semantic,63,17.5,56,16.1,50,16.0,44,11.4
+cancer_no_context,Repeat Semantic,63,17.5,56,14.3,50,14.0,44,9.1

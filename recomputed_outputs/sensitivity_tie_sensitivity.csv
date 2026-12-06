@@ -1,0 +1,21 @@
+threshold,condition,measure,n_retained,ordered,tie_avg,min,max,constant_score
+0.75,cancer_context,Diff. Semantic,50,10.0,12.5,6.0,14.0,False
+0.75,cancer_no_context,Diff. Semantic,50,n.d.,17.5,0.0,22.0,True
+0.8,cancer_context,Diff. Semantic,50,10.0,12.7,6.0,14.0,False
+0.8,cancer_no_context,Diff. Semantic,50,n.d.,17.5,0.0,22.0,True
+0.85,cancer_context,Diff. Semantic,50,12.0,12.2,10.0,14.0,False
+0.85,cancer_no_context,Diff. Semantic,50,14.0,17.7,0.0,22.0,False
+0.9,cancer_context,Diff. Semantic,50,12.0,12.6,8.0,16.0,False
+0.9,cancer_no_context,Diff. Semantic,50,16.0,15.0,14.0,18.0,False
+0.95,cancer_context,Diff. Semantic,50,12.0,12.6,8.0,20.0,False
+0.95,cancer_no_context,Diff. Semantic,50,14.0,14.6,14.0,16.0,False
+0.75,cancer_context,Repeat Semantic,50,12.0,11.9,10.0,14.0,False
+0.75,cancer_no_context,Repeat Semantic,50,n.d.,17.5,0.0,22.0,True
+0.8,cancer_context,Repeat Semantic,50,12.0,11.9,6.0,14.0,False
+0.8,cancer_no_context,Repeat Semantic,50,n.d.,17.5,0.0,22.0,True
+0.85,cancer_context,Repeat Semantic,50,10.0,9.4,6.0,10.0,False
+0.85,cancer_no_context,Repeat Semantic,50,14.0,16.4,0.0,20.0,False
+0.9,cancer_context,Repeat Semantic,50,8.0,10.9,6.0,18.0,False
+0.9,cancer_no_context,Repeat Semantic,50,14.0,13.2,12.0,16.0,False
+0.95,cancer_context,Repeat Semantic,50,10.0,12.8,4.0,20.0,False
+0.95,cancer_no_context,Repeat Semantic,50,18.0,18.5,18.0,20.0,False

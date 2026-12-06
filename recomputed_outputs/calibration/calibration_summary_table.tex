@@ -1,0 +1,14 @@
+\begin{tabular}{llrrrrr}
+\toprule
+Condition & Selection & Decisions & Accuracy & Mean confidence & ECE & Brier score \\
+\midrule
+With context & All outputs (published) & 630 & 0.837 & 0.830 & 0.038 & 0.125 \\
+With context & Prompt variation & 315 & 0.838 & 0.831 & 0.045 & 0.126 \\
+With context & Stochastic repeat & 315 & 0.835 & 0.829 & 0.043 & 0.125 \\
+With context & Distinct outputs (classify1 excluded) & 567 & 0.838 & 0.833 & 0.031 & 0.126 \\
+Without context & All outputs (published) & 630 & 0.825 & 0.859 & 0.033 & 0.126 \\
+Without context & Prompt variation & 315 & 0.832 & 0.859 & 0.045 & 0.124 \\
+Without context & Stochastic repeat & 315 & 0.819 & 0.859 & 0.040 & 0.128 \\
+Without context & Distinct outputs (classify1 excluded) & 567 & 0.825 & 0.858 & 0.033 & 0.127 \\
+\bottomrule
+\end{tabular}
