@@ -2,7 +2,7 @@
 
 This repository accompanies
 
-> P. Tirchas, N. Christakis, D. Drikakis. *Uncertainty-Aware Reliability Layer for Retrieval-Augmented LLM Clinical Decision Support in Pancreatic Cancer Biomarker Triage.* Artificial Intelligence in Medicine (manuscript AIIM-D-26-01836R1).
+> P. Tirchas, N. Christakis, D. Drikakis. *Uncertainty-Aware Reliability Layer for Retrieval-Augmented LLM Clinical Decision Support in Pancreatic Cancer Biomarker Triage.* Paper submitted to Artificial Intelligence in Medicine.
 
 It contains the data split, the retrieval code, the archived model outputs and the scripts that recompute every reported uncertainty, calibration, error-detection and deferral result **from the archived outputs, without any call to a language model**. Table and figure numbers refer to the revised manuscript.
 
