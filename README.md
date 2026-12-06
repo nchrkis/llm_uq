@@ -1,4 +1,4 @@
-# llm_uq: code and archived outputs for the AIIM paper on an uncertainty-aware LLM reliability layer
+# Code and archived outputs for the study of an uncertainty-aware LLM reliability layer
 
 This repository accompanies
 
